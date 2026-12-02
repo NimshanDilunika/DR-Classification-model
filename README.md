@@ -121,9 +121,4 @@ Evaluated across **three independent runs** on a held-out 20% stratified test sp
 
 ---
 
-## 🚀 Getting Started
 
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/NimshanDilunika/DR-Classification-model.git](https://github.com/NimshanDilunika/DR-Classification-model.git)
-cd DR-Classification-model
